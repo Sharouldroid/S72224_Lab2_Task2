@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Lab Widget</string>
+    <string name="label_name">Your Name</string>
+    <string name="hint_name">Enter Your Name</string>
+    <string name="label_gender">Your Gender Name</string>
+    <string name="label_prefs">Your Preferences</string>
+    <string name="label_country">Your Country</string>
+    <string name="btn_submit">Submit</string>
+    <string name="switch_notify">Enable Notification</string>
+
+    <!--Spinner array-->
+    <string-array name="countries">
+        <item>Malaysia</item>
+        <item>Indonesia</item>
+        <item>Singapore</item>
+        <item>Thailand</item>
+        <item>Brunei</item>
+    </string-array>
+</resources>
